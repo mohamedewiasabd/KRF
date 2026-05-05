@@ -60,7 +60,9 @@ app.layout = html.Div(style={'backgroundColor': '#050510', 'color': 'white', 'di
             {"name": "التعامد (Lat/Lon)", "id": "location"},
             {"name": "الارتفاع(KRF)", "id": "alt"},
             {"name": "الشرح الكينماتيكي والفيزيائي المفصل", "id": "desc"}
-        ], style_header={'backgroundColor': '#111', 'color': 'gold', 'fontWeight': 'bold'}, 
+        ],
+        export_format='csv',
+           style_header={'backgroundColor': '#111', 'color': 'gold', 'fontWeight': 'bold'}, 
            style_cell={'backgroundColor': '#050510', 'color': 'white', 'textAlign': 'right', 'padding': '15px', 'whiteSpace': 'normal', 'lineHeight': '1.5'},
            style_data={'borderBottom': '1px solid #333'},
            page_size=20)
